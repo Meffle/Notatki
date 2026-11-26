@@ -12,8 +12,8 @@
 | brak scen zbiorowych; bohaterowie ograniczeni do trzech, tylko mężczyźni | sceny zbiorowe; bohaterowie różnych płci |
 | duża rola **chóru** | mała rola chóru, brak chóru; obecność **didaskaliów** |
 | brak scen krwawych | obecność scen krwawych |
-| – | bohater o skomplikowanej psychice |
-| – | obecność postaci fantastycznych |
-| – | bohater ulega namiętnościom |
+| bohater jest jednowymiarowy, reprezentuje specyficzną ideę lub zachowanie | bohater o skomplikowanej psychice |
+| zasada Mimesis - realizm, ewentualnie wzbogacony przez bóstwa | obecność postaci fantastycznych |
+| brak scen miłości i namiętności na scenie | bohater ulega namiętnościom |
 
 Zob. też: [[Makbet]], [[Romeo i Julia]], [[Odprawa posłów greckich]] (dramat o cechach antycznych).
